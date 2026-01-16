@@ -17,3 +17,6 @@ node_modules
 
 README.md
 .vscode/
+
+# Code solutions from the instructor are saved in .ZIP files
+*.zip
